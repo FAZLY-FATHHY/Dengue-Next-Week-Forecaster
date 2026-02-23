@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.DS_Store
+
+# Generated outputs and local artifacts
+outputs/
+outputs_dengue_web/
+
+# Model artifacts
+*.joblib
+
+# Optional local virtual environments
+.venv/
+venv/

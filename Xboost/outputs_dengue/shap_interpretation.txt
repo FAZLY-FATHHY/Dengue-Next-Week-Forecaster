@@ -1,0 +1,17 @@
+SHAP Dengue Interpretation (Top Drivers)
+========================================
+- cases: mean(|SHAP|)=18.911415
+- lag_1: mean(|SHAP|)=7.643974
+- rolling_mean_4: mean(|SHAP|)=2.818811
+- rolling_max_4: mean(|SHAP|)=1.627883
+- lag_2: mean(|SHAP|)=1.513017
+- month_cos: mean(|SHAP|)=0.438625
+- week_cos: mean(|SHAP|)=0.380706
+- district_Colombo: mean(|SHAP|)=0.317618
+- week_of_year: mean(|SHAP|)=0.314310
+- rolling_min_4: mean(|SHAP|)=0.212453
+
+Interpretation:
+- Strong lag/rolling features indicate temporal persistence in dengue dynamics.
+- Seasonal encodings capture within-year transmission cycles.
+- District dummy variables capture persistent geographic heterogeneity.
